@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sales Analytics Dashboard | Vinay Nelluri</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>body{font-family:Arial,sans-serif;margin:0;background:#f3f6fb;color:#172033}header{background:linear-gradient(135deg,#1f4e79,#2563eb);color:#fff;padding:36px 24px}main{max-width:1100px;margin:auto;padding:24px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}.card,.panel{background:#fff;border-radius:14px;padding:20px;box-shadow:0 4px 18px #0001}.card b{font-size:28px;color:#2563eb;display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin-top:16px}footer{text-align:center;padding:24px;color:#64748b}a{color:#2563eb}</style></head>
+<body><header><h1>Sales Analytics Dashboard</h1><p>12,000 sales records analysed with Python, SQL, Excel & Power BI-ready summaries</p><p>By <b>Vinay Nelluri</b> · B.Tech CSE (Data Science) 2027</p></header>
+<main><section class="cards">
+<div class="card">Total Orders<b>12,000</b></div><div class="card">Total Revenue<b>₹20.56 Cr</b></div><div class="card">Total Profit<b>₹5.78 Cr</b></div><div class="card">Top Category<b>Electronics</b></div><div class="card">Top Region<b>South</b></div>
+</section>
+<section class="grid"><div class="panel"><h2>Revenue by Category</h2><canvas id="cat"></canvas></div>
+<div class="panel"><h2>Revenue by Region</h2><canvas id="reg"></canvas></div></section>
+<section class="panel" style="margin-top:16px"><h2>Key Insights</h2><ul><li>Electronics contributes the highest revenue: ₹15.50 crore.</li><li>South region leads with ₹5.68 crore revenue.</li><li>Online is the largest sales channel in the sample dataset.</li><li>UPI is the most used payment method.</li></ul>
+<p><a href="https://github.com/NelluriVinay/sales-analytics-dashboard">View project on GitHub</a> · <a href="https://www.linkedin.com/in/vinay-nelluri-a833272a4">LinkedIn</a></p>
+<p><small>Sample dataset created for learning and portfolio demonstration.</small></p></section></main>
+<footer>Built by Vinay Nelluri</footer>
+<script>
+new Chart(cat,{type:'bar',data:{labels:['Electronics','Fashion','Home','Sports','Grocery'],datasets:[{label:'Revenue ₹ Cr',data:[15.50,2.1,1.4,1.0,0.56],backgroundColor:['#2563eb','#16a34a','#f59e0b','#dc2626','#7c3aed']}]}});
+new Chart(reg,{type:'doughnut',data:{labels:['South','West','North','East','Central'],datasets:[{data:[5.68,4.9,4.5,3.3,2.18],backgroundColor:['#2563eb','#16a34a','#f59e0b','#dc2626','#7c3aed']}]}});
+</script></body></html>
